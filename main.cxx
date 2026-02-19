@@ -76,8 +76,10 @@ void runExperiment(const G& x) {
     );
   };
   // Find static Louvain.
-  auto b1 = louvainStaticOmp(x, {repeat});
-  flog(b1, "louvainStaticOmp");
+    for(int i = 0; i < 21; i++){
+        auto b1 = louvainStaticOmp(x, {1});
+        flog(b1, "louvainStaticOmp");
+    }
 }
 
 
